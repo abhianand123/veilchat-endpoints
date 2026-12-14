@@ -2,20 +2,20 @@
   "schema_version": 1,
   "deployment_id": "shishtagram-prod",
   "deployment_generation": 1,
-  "sequence": 6,
-  "issued_at": "2026-12-14T10:07:17Z",
-  "expires_at": "2026-12-15T22:07:17Z",
+  "sequence": 7,
+  "issued_at": "2026-12-14T11:09:01Z",
+  "expires_at": "2026-12-15T23:09:01Z",
   "min_supported_android_version_code": 1,
   "endpoints": {
-    "admin_api": "https://temple-oscar-confident-hudson.trycloudflare.com/api/v1/admin",
-    "admin_portal": "https://temple-oscar-confident-hudson.trycloudflare.com/admin",
-    "api": "https://temple-oscar-confident-hudson.trycloudflare.com/api/v1",
-    "health": "https://temple-oscar-confident-hudson.trycloudflare.com/api/v1/health",
-    "media": "https://temple-oscar-confident-hudson.trycloudflare.com/api/v1/attachments",
-    "websocket": "wss://temple-oscar-confident-hudson.trycloudflare.com/ws"
+    "admin_api": "https://colleagues-consists-everybody-suites.trycloudflare.com/api/v1/admin",
+    "admin_portal": "https://colleagues-consists-everybody-suites.trycloudflare.com/admin",
+    "api": "https://colleagues-consists-everybody-suites.trycloudflare.com/api/v1",
+    "health": "https://colleagues-consists-everybody-suites.trycloudflare.com/api/v1/health",
+    "media": "https://colleagues-consists-everybody-suites.trycloudflare.com/api/v1/attachments",
+    "websocket": "wss://colleagues-consists-everybody-suites.trycloudflare.com/ws"
   },
   "server_identity_key_id": "srv-id-2026-12",
   "server_identity_public_key_b64": "4AKnjySHT5+JUkpm7aF8fsiWq7ySmJinvjFG6INVG1E=",
   "signing_key_id": "ep-sign-2026-12",
-  "signature_b64": "kb7H2/2PgE1YrWcoyOMrodG7gYnBCG0MXvqaWYgGblF6fj0j8ZGrALtTT8+ChOHIduMKO9gdBoe1jYb8dgg5BQ=="
+  "signature_b64": "7b2wzEquA7edNz48hxuybE7tjPx30l6wZokNPud/i+E/I0lqV6Wy9YgdKzRJF9TSHy9t48Ccuvbhr0XS+Cm+AA=="
 }
