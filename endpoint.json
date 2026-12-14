@@ -2,20 +2,20 @@
   "schema_version": 1,
   "deployment_id": "shishtagram-prod",
   "deployment_generation": 1,
-  "sequence": 5,
-  "issued_at": "2026-12-14T09:59:49Z",
-  "expires_at": "2026-12-15T21:59:49Z",
+  "sequence": 6,
+  "issued_at": "2026-12-14T10:07:17Z",
+  "expires_at": "2026-12-15T22:07:17Z",
   "min_supported_android_version_code": 1,
   "endpoints": {
-    "admin_api": "https://tension-actions-predict-stevens.trycloudflare.com/api/v1/admin",
-    "admin_portal": "https://tension-actions-predict-stevens.trycloudflare.com/admin",
-    "api": "https://tension-actions-predict-stevens.trycloudflare.com/api/v1",
-    "health": "https://tension-actions-predict-stevens.trycloudflare.com/api/v1/health",
-    "media": "https://tension-actions-predict-stevens.trycloudflare.com/api/v1/attachments",
-    "websocket": "wss://tension-actions-predict-stevens.trycloudflare.com/ws"
+    "admin_api": "https://temple-oscar-confident-hudson.trycloudflare.com/api/v1/admin",
+    "admin_portal": "https://temple-oscar-confident-hudson.trycloudflare.com/admin",
+    "api": "https://temple-oscar-confident-hudson.trycloudflare.com/api/v1",
+    "health": "https://temple-oscar-confident-hudson.trycloudflare.com/api/v1/health",
+    "media": "https://temple-oscar-confident-hudson.trycloudflare.com/api/v1/attachments",
+    "websocket": "wss://temple-oscar-confident-hudson.trycloudflare.com/ws"
   },
   "server_identity_key_id": "srv-id-2026-12",
   "server_identity_public_key_b64": "4AKnjySHT5+JUkpm7aF8fsiWq7ySmJinvjFG6INVG1E=",
   "signing_key_id": "ep-sign-2026-12",
-  "signature_b64": "LfKMWTGbYPmrbZkCdHewO4/yd2gnI+31KBYhEC0JEdlI0Jb5Ckk/4SwBpdMXhNve+ZTk4wPhiq9yJBr/FNTiDg=="
+  "signature_b64": "kb7H2/2PgE1YrWcoyOMrodG7gYnBCG0MXvqaWYgGblF6fj0j8ZGrALtTT8+ChOHIduMKO9gdBoe1jYb8dgg5BQ=="
 }
