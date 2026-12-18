@@ -2,20 +2,20 @@
   "schema_version": 1,
   "deployment_id": "shishtagram-prod",
   "deployment_generation": 1,
-  "sequence": 8,
-  "issued_at": "2026-12-14T12:44:39Z",
-  "expires_at": "2026-12-16T00:44:39Z",
+  "sequence": 9,
+  "issued_at": "2026-12-18T09:45:52Z",
+  "expires_at": "2026-12-19T21:45:52Z",
   "min_supported_android_version_code": 1,
   "endpoints": {
-    "admin_api": "https://bus-limit-webcams-pipes.trycloudflare.com/api/v1/admin",
-    "admin_portal": "https://bus-limit-webcams-pipes.trycloudflare.com/admin",
-    "api": "https://bus-limit-webcams-pipes.trycloudflare.com/api/v1",
-    "health": "https://bus-limit-webcams-pipes.trycloudflare.com/api/v1/health",
-    "media": "https://bus-limit-webcams-pipes.trycloudflare.com/api/v1/attachments",
-    "websocket": "wss://bus-limit-webcams-pipes.trycloudflare.com/ws"
+    "admin_api": "https://hydraulic-trusts-emerald-engines.trycloudflare.com/api/v1/admin",
+    "admin_portal": "https://hydraulic-trusts-emerald-engines.trycloudflare.com/admin",
+    "api": "https://hydraulic-trusts-emerald-engines.trycloudflare.com/api/v1",
+    "health": "https://hydraulic-trusts-emerald-engines.trycloudflare.com/api/v1/health",
+    "media": "https://hydraulic-trusts-emerald-engines.trycloudflare.com/api/v1/attachments",
+    "websocket": "wss://hydraulic-trusts-emerald-engines.trycloudflare.com/ws"
   },
   "server_identity_key_id": "srv-id-2026-12",
   "server_identity_public_key_b64": "4AKnjySHT5+JUkpm7aF8fsiWq7ySmJinvjFG6INVG1E=",
   "signing_key_id": "ep-sign-2026-12",
-  "signature_b64": "RgQT3WOQSOsIL7WcHTg3H9Ap6VstViBu3c+YMCDhIX2iTxtBUiF5c7RX+0a0X4Y3LdA+/LI8f9vVOWGO0EBcCw=="
+  "signature_b64": "Fe8sS2LeJTehFVsQudnC24trK1AaCzrhW1JWDvmupsdGWD4vQYZs9UejYOfiAiOHGiWfZGgZEkH3+D+afV+ADw=="
 }
