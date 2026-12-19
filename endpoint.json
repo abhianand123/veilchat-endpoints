@@ -2,20 +2,20 @@
   "schema_version": 1,
   "deployment_id": "shishtagram-prod",
   "deployment_generation": 1,
-  "sequence": 9,
-  "issued_at": "2026-12-18T09:45:52Z",
-  "expires_at": "2026-12-19T21:45:52Z",
+  "sequence": 10,
+  "issued_at": "2026-12-19T13:51:24Z",
+  "expires_at": "2026-12-21T01:51:24Z",
   "min_supported_android_version_code": 1,
   "endpoints": {
-    "admin_api": "https://hydraulic-trusts-emerald-engines.trycloudflare.com/api/v1/admin",
-    "admin_portal": "https://hydraulic-trusts-emerald-engines.trycloudflare.com/admin",
-    "api": "https://hydraulic-trusts-emerald-engines.trycloudflare.com/api/v1",
-    "health": "https://hydraulic-trusts-emerald-engines.trycloudflare.com/api/v1/health",
-    "media": "https://hydraulic-trusts-emerald-engines.trycloudflare.com/api/v1/attachments",
-    "websocket": "wss://hydraulic-trusts-emerald-engines.trycloudflare.com/ws"
+    "admin_api": "https://earned-hearts-horse-witch.trycloudflare.com/api/v1/admin",
+    "admin_portal": "https://earned-hearts-horse-witch.trycloudflare.com/admin",
+    "api": "https://earned-hearts-horse-witch.trycloudflare.com/api/v1",
+    "health": "https://earned-hearts-horse-witch.trycloudflare.com/api/v1/health",
+    "media": "https://earned-hearts-horse-witch.trycloudflare.com/api/v1/attachments",
+    "websocket": "wss://earned-hearts-horse-witch.trycloudflare.com/ws"
   },
   "server_identity_key_id": "srv-id-2026-12",
   "server_identity_public_key_b64": "4AKnjySHT5+JUkpm7aF8fsiWq7ySmJinvjFG6INVG1E=",
   "signing_key_id": "ep-sign-2026-12",
-  "signature_b64": "Fe8sS2LeJTehFVsQudnC24trK1AaCzrhW1JWDvmupsdGWD4vQYZs9UejYOfiAiOHGiWfZGgZEkH3+D+afV+ADw=="
+  "signature_b64": "OkJq8qSPTg239t5bYsRcah7sz2te6n2+EOEm5Ljg80xKrsc238zXvk+g0fP7tU7m+tVg+tiyciyUnTTRcNOtBA=="
 }
